@@ -56,3 +56,9 @@ $py = ".\.venv\Scripts\python.exe"
 ```powershell
 .\run_gui.bat
 ```
+
+### Thao tác nhanh trên giao diện (GUI)
+1. **Chọn file video nguồn:** Repository trên GitHub không kèm video gốc trong `datasets/raw/`, nên tại mục `Video MP4:` hãy bấm nút **`Chọn...`** để chọn một file `.mp4` đánh đơn góc quay cố định sau sân trên máy (có thể bấm **`Quét đoạn 10p đẹp nhất (scan_video)`** để tự gợi ý đoạn ít cắt cảnh nhất).
+2. **Chọn thiết bị xử lý (`GPU` hoặc `CPU`):** Giao diện mặc định chọn **`GPU CUDA (0)`**. Nếu máy không có card đồ họa NVIDIA CUDA, hãy tích chuyển sang **`CPU`** trước khi chạy (hoặc cài bản PyTorch phù hợp nếu máy không dùng CUDA 12.4).
+3. **Chế độ hiệu chuẩn & thời lượng:** Giữ mặc định **`Tự động + Click tay nếu lỗi (--auto --fallback-pick)`**, có thể bấm nút nhanh **`30s`** để kiểm tra thử lưới sân trước khi chạy **`600s`**, và tích đủ 4 bước (`1. Calibrate` đến `4. Verify`).
+4. **Chạy & xem kết quả:** Bấm **`▶ CHẠY TẤT CẢ`**; sau khi hoàn tất, xem trực tiếp bản đồ nhiệt ở khung bên phải hoặc bấm **`Mở Video Demo`** / **`Mở thư mục KQ`**.
