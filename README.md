@@ -4,7 +4,7 @@ Hệ thống thị giác máy tính tự động phát hiện vận động viê
 
 Hệ thống tự huấn luyện mô hình phát hiện hai lớp (`player` và `foot`) bằng **YOLO26m** kết hợp biến đổi phối cảnh **Homography** và lọc **Kalman**, **không** sử dụng thư viện ước lượng tư thế dựng sẵn hay ByteTrack.
 
-- [Trọng số mô hình đã huấn luyện (`best.pt` — Release v1.0)](https://github.com/HoaiTarn/badminton-heatmap/releases/tag/v1.0) · [Thông tin mô hình](models/MODEL_CARD.md)
+- [Trọng số mô hình đã huấn luyện (`best.pt`)](models/best.pt) · [Thông tin mô hình](models/MODEL_CARD.md)
 - [Biểu đồ huấn luyện Colab](training/runs/singles_yolo26m_960/results.svg) · [Thư mục minh chứng số liệu](report/evidence)
 
 ## Kết quả chính trên hai đoạn kiểm chứng 600 giây
@@ -29,7 +29,7 @@ Hệ thống tự huấn luyện mô hình phát hiện hai lớp (`player` và 
 - `src/`: Mã nguồn xử lý cốt lõi (hiệu chuẩn sân, lọc cảnh quay, phát hiện đối tượng, quy đổi mét, lọc Kalman, bản đồ nhiệt, kết xuất video).
 - `scripts/`: Công cụ dòng lệnh (`calibrate`, `analyze`, `render`, `verify`, `check_snapshot`) và giao diện đồ họa Desktop GUI (`run_gui.py`).
 - `configs/`: Cấu hình chuẩn cho hệ thống (`config.yaml`, `verify_v3_cm25.yaml`, `verify_v3_bwf20.yaml`, `source_map.yaml`, `court_points.json`, `intervals.csv`).
-- `models/`: Thẻ mô tả mô hình (`MODEL_CARD.md`); tệp trọng số `best.pt` (`42,0 MB`, epoch 49) được phát hành tại [GitHub Release v1.0](https://github.com/HoaiTarn/badminton-heatmap/releases/tag/v1.0) (tải về đặt vào `models/best.pt` khi chạy cục bộ).
+- `models/`: Trọng số tốt nhất (`best.pt`, `42,0 MB`, epoch 49) và thẻ mô tả mô hình (`MODEL_CARD.md`).
 - `notebooks/` & `training/`: Notebook huấn luyện trên Google Colab và biểu đồ kết quả huấn luyện thực tế.
 - `report/`: Thư mục đối chứng số liệu thực nghiệm `report/evidence/` (báo cáo PDF/Word và video demo nộp riêng).
 - `tests/`: Bộ kiểm thử đơn vị và hồi quy (`41` ca kiểm thử `pytest`).
@@ -37,8 +37,6 @@ Hệ thống tự huấn luyện mô hình phát hiện hai lớp (`player` và 
 ## Kiểm chứng nhanh không cần video gốc hay GPU
 
 ```powershell
-# Nếu vừa clone từ GitHub và chưa có models/best.pt, tải trọng số từ Release v1.0 trước:
-Invoke-WebRequest https://github.com/HoaiTarn/badminton-heatmap/releases/download/v1.0/best.pt -OutFile models/best.pt
 py -3.12 -m scripts.check_snapshot
 ```
 
