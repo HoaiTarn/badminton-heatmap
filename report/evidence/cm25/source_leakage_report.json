@@ -1,0 +1,573 @@
+{
+  "source_pts_violations": [
+    {
+      "source_id": "thailand_open_cam_tv",
+      "gap_s": 1.2333,
+      "a": {
+        "split": "val",
+        "video_id": "match",
+        "file": "images/val/frame_00209_t470.50.jpg",
+        "source_pts_s": 875.5,
+        "pts_s": 470.5,
+        "t_s": 470.5
+      },
+      "b": {
+        "split": "train",
+        "video_id": "v7_axe_chr",
+        "file": "images/train/v7_axe_chr_0027_t0876.73.jpg",
+        "source_pts_s": 876.7333,
+        "pts_s": 876.7333,
+        "t_s": 876.7333
+      }
+    },
+    {
+      "source_id": "thailand_open_cam_tv",
+      "gap_s": 1.2667,
+      "a": {
+        "split": "train",
+        "video_id": "v7_axe_chr",
+        "file": "images/train/v7_axe_chr_0027_t0876.73.jpg",
+        "source_pts_s": 876.7333,
+        "pts_s": 876.7333,
+        "t_s": 876.7333
+      },
+      "b": {
+        "split": "val",
+        "video_id": "match",
+        "file": "images/val/frame_00210_t473.00.jpg",
+        "source_pts_s": 878.0,
+        "pts_s": 473.0,
+        "t_s": 473.0
+      }
+    },
+    {
+      "source_id": "thailand_open_cam_tv",
+      "gap_s": 0.7333,
+      "a": {
+        "split": "val",
+        "video_id": "match",
+        "file": "images/val/frame_00213_t477.00.jpg",
+        "source_pts_s": 882.0,
+        "pts_s": 477.0,
+        "t_s": 477.0
+      },
+      "b": {
+        "split": "train",
+        "video_id": "v7_axe_chr",
+        "file": "images/train/v7_axe_chr_0028_t0882.73.jpg",
+        "source_pts_s": 882.7333,
+        "pts_s": 882.7333,
+        "t_s": 882.7333
+      }
+    },
+    {
+      "source_id": "thailand_open_cam_tv",
+      "gap_s": 0.2667,
+      "a": {
+        "split": "train",
+        "video_id": "v7_axe_chr",
+        "file": "images/train/v7_axe_chr_0028_t0882.73.jpg",
+        "source_pts_s": 882.7333,
+        "pts_s": 882.7333,
+        "t_s": 882.7333
+      },
+      "b": {
+        "split": "val",
+        "video_id": "match",
+        "file": "images/val/frame_00214_t478.00.jpg",
+        "source_pts_s": 883.0,
+        "pts_s": 478.0,
+        "t_s": 478.0
+      }
+    },
+    {
+      "source_id": "thailand_open_cam_tv",
+      "gap_s": 1.2667,
+      "a": {
+        "split": "train",
+        "video_id": "v7_axe_chr",
+        "file": "images/train/v7_axe_chr_0028_t0882.73.jpg",
+        "source_pts_s": 882.7333,
+        "pts_s": 882.7333,
+        "t_s": 882.7333
+      },
+      "b": {
+        "split": "val",
+        "video_id": "match",
+        "file": "images/val/frame_00215_t479.00.jpg",
+        "source_pts_s": 884.0,
+        "pts_s": 479.0,
+        "t_s": 479.0
+      }
+    },
+    {
+      "source_id": "thailand_open_cam_tv",
+      "gap_s": 1.7333,
+      "a": {
+        "split": "val",
+        "video_id": "match",
+        "file": "images/val/frame_00216_t480.00.jpg",
+        "source_pts_s": 885.0,
+        "pts_s": 480.0,
+        "t_s": 480.0
+      },
+      "b": {
+        "split": "train",
+        "video_id": "v7_axe_chr",
+        "file": "images/train/v7_axe_chr_0029_t0886.73.jpg",
+        "source_pts_s": 886.7333,
+        "pts_s": 886.7333,
+        "t_s": 886.7333
+      }
+    },
+    {
+      "source_id": "thailand_open_cam_tv",
+      "gap_s": 1.2333,
+      "a": {
+        "split": "val",
+        "video_id": "match",
+        "file": "images/val/frame_00217_t480.50.jpg",
+        "source_pts_s": 885.5,
+        "pts_s": 480.5,
+        "t_s": 480.5
+      },
+      "b": {
+        "split": "train",
+        "video_id": "v7_axe_chr",
+        "file": "images/train/v7_axe_chr_0029_t0886.73.jpg",
+        "source_pts_s": 886.7333,
+        "pts_s": 886.7333,
+        "t_s": 886.7333
+      }
+    },
+    {
+      "source_id": "thailand_open_cam_tv",
+      "gap_s": 0.2667,
+      "a": {
+        "split": "train",
+        "video_id": "v7_axe_chr",
+        "file": "images/train/v7_axe_chr_0029_t0886.73.jpg",
+        "source_pts_s": 886.7333,
+        "pts_s": 886.7333,
+        "t_s": 886.7333
+      },
+      "b": {
+        "split": "val",
+        "video_id": "match",
+        "file": "images/val/frame_00218_t482.00.jpg",
+        "source_pts_s": 887.0,
+        "pts_s": 482.0,
+        "t_s": 482.0
+      }
+    },
+    {
+      "source_id": "thailand_open_cam_tv",
+      "gap_s": 0.7667,
+      "a": {
+        "split": "train",
+        "video_id": "v7_axe_chr",
+        "file": "images/train/v7_axe_chr_0029_t0886.73.jpg",
+        "source_pts_s": 886.7333,
+        "pts_s": 886.7333,
+        "t_s": 886.7333
+      },
+      "b": {
+        "split": "val",
+        "video_id": "match",
+        "file": "images/val/frame_00219_t482.50.jpg",
+        "source_pts_s": 887.5,
+        "pts_s": 482.5,
+        "t_s": 482.5
+      }
+    },
+    {
+      "source_id": "thailand_open_cam_tv",
+      "gap_s": 1.2667,
+      "a": {
+        "split": "train",
+        "video_id": "v7_axe_chr",
+        "file": "images/train/v7_axe_chr_0029_t0886.73.jpg",
+        "source_pts_s": 886.7333,
+        "pts_s": 886.7333,
+        "t_s": 886.7333
+      },
+      "b": {
+        "split": "val",
+        "video_id": "match",
+        "file": "images/val/frame_00220_t483.00.jpg",
+        "source_pts_s": 888.0,
+        "pts_s": 483.0,
+        "t_s": 483.0
+      }
+    },
+    {
+      "source_id": "thailand_open_cam_tv",
+      "gap_s": 1.7667,
+      "a": {
+        "split": "train",
+        "video_id": "v7_axe_chr",
+        "file": "images/train/v7_axe_chr_0029_t0886.73.jpg",
+        "source_pts_s": 886.7333,
+        "pts_s": 886.7333,
+        "t_s": 886.7333
+      },
+      "b": {
+        "split": "val",
+        "video_id": "match",
+        "file": "images/val/frame_00221_t483.50.jpg",
+        "source_pts_s": 888.5,
+        "pts_s": 483.5,
+        "t_s": 483.5
+      }
+    },
+    {
+      "source_id": "thailand_open_cam_tv",
+      "gap_s": 1.7333,
+      "a": {
+        "split": "val",
+        "video_id": "match",
+        "file": "images/val/frame_00222_t484.00.jpg",
+        "source_pts_s": 889.0,
+        "pts_s": 484.0,
+        "t_s": 484.0
+      },
+      "b": {
+        "split": "train",
+        "video_id": "v7_axe_chr",
+        "file": "images/train/v7_axe_chr_0030_t0890.73.jpg",
+        "source_pts_s": 890.7333,
+        "pts_s": 890.7333,
+        "t_s": 890.7333
+      }
+    },
+    {
+      "source_id": "thailand_open_cam_tv",
+      "gap_s": 0.2667,
+      "a": {
+        "split": "train",
+        "video_id": "v7_axe_chr",
+        "file": "images/train/v7_axe_chr_0030_t0890.73.jpg",
+        "source_pts_s": 890.7333,
+        "pts_s": 890.7333,
+        "t_s": 890.7333
+      },
+      "b": {
+        "split": "val",
+        "video_id": "match",
+        "file": "images/val/frame_00223_t486.00.jpg",
+        "source_pts_s": 891.0,
+        "pts_s": 486.0,
+        "t_s": 486.0
+      }
+    },
+    {
+      "source_id": "thailand_open_cam_tv",
+      "gap_s": 1.2667,
+      "a": {
+        "split": "train",
+        "video_id": "v7_axe_chr",
+        "file": "images/train/v7_axe_chr_0030_t0890.73.jpg",
+        "source_pts_s": 890.7333,
+        "pts_s": 890.7333,
+        "t_s": 890.7333
+      },
+      "b": {
+        "split": "val",
+        "video_id": "match",
+        "file": "images/val/frame_00224_t487.00.jpg",
+        "source_pts_s": 892.0,
+        "pts_s": 487.0,
+        "t_s": 487.0
+      }
+    },
+    {
+      "source_id": "thailand_open_cam_tv",
+      "gap_s": 1.2333,
+      "a": {
+        "split": "val",
+        "video_id": "match",
+        "file": "images/val/frame_00226_t489.50.jpg",
+        "source_pts_s": 894.5,
+        "pts_s": 489.5,
+        "t_s": 489.5
+      },
+      "b": {
+        "split": "train",
+        "video_id": "v7_axe_chr",
+        "file": "images/train/v7_axe_chr_0031_t0895.73.jpg",
+        "source_pts_s": 895.7333,
+        "pts_s": 895.7333,
+        "t_s": 895.7333
+      }
+    },
+    {
+      "source_id": "thailand_open_cam_tv",
+      "gap_s": 0.7333,
+      "a": {
+        "split": "val",
+        "video_id": "match",
+        "file": "images/val/frame_00227_t490.00.jpg",
+        "source_pts_s": 895.0,
+        "pts_s": 490.0,
+        "t_s": 490.0
+      },
+      "b": {
+        "split": "train",
+        "video_id": "v7_axe_chr",
+        "file": "images/train/v7_axe_chr_0031_t0895.73.jpg",
+        "source_pts_s": 895.7333,
+        "pts_s": 895.7333,
+        "t_s": 895.7333
+      }
+    },
+    {
+      "source_id": "thailand_open_cam_tv",
+      "gap_s": 0.2333,
+      "a": {
+        "split": "val",
+        "video_id": "match",
+        "file": "images/val/frame_00228_t490.50.jpg",
+        "source_pts_s": 895.5,
+        "pts_s": 490.5,
+        "t_s": 490.5
+      },
+      "b": {
+        "split": "train",
+        "video_id": "v7_axe_chr",
+        "file": "images/train/v7_axe_chr_0031_t0895.73.jpg",
+        "source_pts_s": 895.7333,
+        "pts_s": 895.7333,
+        "t_s": 895.7333
+      }
+    },
+    {
+      "source_id": "thailand_open_cam_tv",
+      "gap_s": 0.7667,
+      "a": {
+        "split": "train",
+        "video_id": "v7_axe_chr",
+        "file": "images/train/v7_axe_chr_0031_t0895.73.jpg",
+        "source_pts_s": 895.7333,
+        "pts_s": 895.7333,
+        "t_s": 895.7333
+      },
+      "b": {
+        "split": "val",
+        "video_id": "match",
+        "file": "images/val/frame_00229_t491.50.jpg",
+        "source_pts_s": 896.5,
+        "pts_s": 491.5,
+        "t_s": 491.5
+      }
+    },
+    {
+      "source_id": "thailand_open_cam_tv",
+      "gap_s": 1.2667,
+      "a": {
+        "split": "train",
+        "video_id": "v7_axe_chr",
+        "file": "images/train/v7_axe_chr_0031_t0895.73.jpg",
+        "source_pts_s": 895.7333,
+        "pts_s": 895.7333,
+        "t_s": 895.7333
+      },
+      "b": {
+        "split": "val",
+        "video_id": "match",
+        "file": "images/val/frame_00230_t492.00.jpg",
+        "source_pts_s": 897.0,
+        "pts_s": 492.0,
+        "t_s": 492.0
+      }
+    },
+    {
+      "source_id": "thailand_open_cam_tv",
+      "gap_s": 1.7667,
+      "a": {
+        "split": "train",
+        "video_id": "v7_axe_chr",
+        "file": "images/train/v7_axe_chr_0031_t0895.73.jpg",
+        "source_pts_s": 895.7333,
+        "pts_s": 895.7333,
+        "t_s": 895.7333
+      },
+      "b": {
+        "split": "val",
+        "video_id": "match",
+        "file": "images/val/frame_00231_t492.50.jpg",
+        "source_pts_s": 897.5,
+        "pts_s": 492.5,
+        "t_s": 492.5
+      }
+    },
+    {
+      "source_id": "thailand_open_cam_tv",
+      "gap_s": 1.7333,
+      "a": {
+        "split": "val",
+        "video_id": "match",
+        "file": "images/val/frame_00234_t495.00.jpg",
+        "source_pts_s": 900.0,
+        "pts_s": 495.0,
+        "t_s": 495.0
+      },
+      "b": {
+        "split": "train",
+        "video_id": "v7_axe_chr",
+        "file": "images/train/v7_axe_chr_0032_t0901.73.jpg",
+        "source_pts_s": 901.7333,
+        "pts_s": 901.7333,
+        "t_s": 901.7333
+      }
+    },
+    {
+      "source_id": "thailand_open_cam_tv",
+      "gap_s": 1.2333,
+      "a": {
+        "split": "val",
+        "video_id": "match",
+        "file": "images/val/frame_00235_t495.50.jpg",
+        "source_pts_s": 900.5,
+        "pts_s": 495.5,
+        "t_s": 495.5
+      },
+      "b": {
+        "split": "train",
+        "video_id": "v7_axe_chr",
+        "file": "images/train/v7_axe_chr_0032_t0901.73.jpg",
+        "source_pts_s": 901.7333,
+        "pts_s": 901.7333,
+        "t_s": 901.7333
+      }
+    },
+    {
+      "source_id": "thailand_open_cam_tv",
+      "gap_s": 0.7333,
+      "a": {
+        "split": "val",
+        "video_id": "match",
+        "file": "images/val/frame_00236_t496.00.jpg",
+        "source_pts_s": 901.0,
+        "pts_s": 496.0,
+        "t_s": 496.0
+      },
+      "b": {
+        "split": "train",
+        "video_id": "v7_axe_chr",
+        "file": "images/train/v7_axe_chr_0032_t0901.73.jpg",
+        "source_pts_s": 901.7333,
+        "pts_s": 901.7333,
+        "t_s": 901.7333
+      }
+    },
+    {
+      "source_id": "thailand_open_cam_tv",
+      "gap_s": 0.2333,
+      "a": {
+        "split": "val",
+        "video_id": "match",
+        "file": "images/val/frame_00237_t496.50.jpg",
+        "source_pts_s": 901.5,
+        "pts_s": 496.5,
+        "t_s": 496.5
+      },
+      "b": {
+        "split": "train",
+        "video_id": "v7_axe_chr",
+        "file": "images/train/v7_axe_chr_0032_t0901.73.jpg",
+        "source_pts_s": 901.7333,
+        "pts_s": 901.7333,
+        "t_s": 901.7333
+      }
+    },
+    {
+      "source_id": "thailand_open_cam_tv",
+      "gap_s": 0.2667,
+      "a": {
+        "split": "train",
+        "video_id": "v7_axe_chr",
+        "file": "images/train/v7_axe_chr_0032_t0901.73.jpg",
+        "source_pts_s": 901.7333,
+        "pts_s": 901.7333,
+        "t_s": 901.7333
+      },
+      "b": {
+        "split": "val",
+        "video_id": "match",
+        "file": "images/val/frame_00238_t497.00.jpg",
+        "source_pts_s": 902.0,
+        "pts_s": 497.0,
+        "t_s": 497.0
+      }
+    },
+    {
+      "source_id": "thailand_open_cam_tv",
+      "gap_s": 1.7667,
+      "a": {
+        "split": "train",
+        "video_id": "v7_axe_chr",
+        "file": "images/train/v7_axe_chr_0032_t0901.73.jpg",
+        "source_pts_s": 901.7333,
+        "pts_s": 901.7333,
+        "t_s": 901.7333
+      },
+      "b": {
+        "split": "val",
+        "video_id": "match",
+        "file": "images/val/frame_00239_t498.50.jpg",
+        "source_pts_s": 903.5,
+        "pts_s": 498.5,
+        "t_s": 498.5
+      }
+    }
+  ],
+  "raw_t_violations": [],
+  "matches_by_split": {
+    "thailand_open_2021_axelsen_christie": {
+      "train": [
+        "match",
+        "v7_axe_chr"
+      ],
+      "val": [
+        "match"
+      ],
+      "test": [
+        "match"
+      ]
+    },
+    "asy_intanon_match": {
+      "train": [
+        "v3_asy_int"
+      ],
+      "val": [
+        "v3_asy_int"
+      ]
+    },
+    "nkl_axelsen_match": {
+      "train": [
+        "v5_nkl_axe"
+      ],
+      "test": [
+        "v5_nkl_axe"
+      ]
+    },
+    "wtf2023_f_syq_axelsen": {
+      "train": [
+        "v8_syq_wtf23",
+        "v9_nice_4k"
+      ],
+      "val": [
+        "v8_syq_wtf23",
+        "v9_nice_4k"
+      ]
+    },
+    "paris2024_ms_final": {
+      "train": [
+        "v10_paris24"
+      ],
+      "val": [
+        "v10_paris24"
+      ]
+    }
+  }
+}

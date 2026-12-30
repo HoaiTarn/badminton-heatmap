@@ -1,0 +1,23 @@
+{
+  "schema_version": "2.1",
+  "source_video": "LI-NING China Masters 2025 - Weng Hong Yang (CHN) vs. Lin Chun-Yi (TPE) - F.mp4",
+  "duration_s": 600.0,
+  "fps": 25,
+  "speed": 6.0,
+  "size_px": [
+    1920,
+    1080
+  ],
+  "expected_demo_duration_s": 100.0,
+  "out_frames": 2500,
+  "rendered_valid_frames": 798,
+  "pts_mismatches": 0,
+  "artifacts_sha256": {
+    "tracks_csv": "df4aed382d2e88ea00da3478b0fb7e0a2ca49f94fbeaf1315f0b040565a2a2c7",
+    "h_json": "be1fd3dd01df54b1b9b9fe7065d924d8fb879d504538d771d7c15b7b0d7c61a7",
+    "summary_json": "02dcece5dc18fee5e5cf266440039975e7d9a3c230db50ab0c1afdfec1598073",
+    "heatmap_png": "e47166475a7c34e2928829181182828ef1d743e73d59fa2496431892319c073f",
+    "heatmap_active_png": "7a730b3d32ee41fb4b2c83f88f02f6f479a3d4378fa077c91cefd065aa7556b5",
+    "demo_mp4": "94ff0a4266a08b51aaacd62abc96d885950e88e2112a78cdd09db4878d392208"
+  }
+}

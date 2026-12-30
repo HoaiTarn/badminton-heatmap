@@ -1,0 +1,12 @@
+axis,zone,seconds,pct_valid,pct_window
+vertical,Trên lưới,4.8667,3.3828,0.8111
+vertical,Giữa sân,110.8000,77.0158,18.4667
+vertical,Cuối sân,28.2000,19.6015,4.7000
+horizontal,Trái,75.4000,52.4096,12.5667
+horizontal,Phải,68.4667,47.5904,11.4111
+grid_3x2,Trên lưới - Trái,2.6667,1.8536,0.4444
+grid_3x2,Trên lưới - Phải,2.2000,1.5292,0.3667
+grid_3x2,Giữa sân - Trái,55.6667,38.6932,9.2778
+grid_3x2,Giữa sân - Phải,55.1333,38.3225,9.1889
+grid_3x2,Cuối sân - Trái,17.0667,11.8628,2.8444
+grid_3x2,Cuối sân - Phải,11.1333,7.7386,1.8556

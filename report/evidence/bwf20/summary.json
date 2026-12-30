@@ -1,0 +1,79 @@
+{
+  "schema_version": "2.1",
+  "clock_mode": "t_s",
+  "source_video": "QF - MS - SHI Yu Qi (CHN) [7] vs. Viktor AXELSEN (DEN) [2] - BWF 2020.mp4",
+  "sample_hz": 15,
+  "expected_sample_count": 9000,
+  "decoded_frame_count": 9000,
+  "total_window_s": 600.0,
+  "valid_seconds": 143.8667,
+  "coverage_pct": 23.98,
+  "feet_observed_seconds": 133.0667,
+  "feet_coverage_pct": 22.18,
+  "fallback_seconds": 10.8,
+  "fallback_pct": 1.8,
+  "scene_open_seconds": 188.0,
+  "valid_pct_given_scene_open": 76.52,
+  "valid_segment_count": 243,
+  "longest_valid_segment_s": 3.8667,
+  "foot_segment_count": 249,
+  "longest_foot_segment_s": 3.8667,
+  "off_view_reason_seconds": {
+    "hsv_cut": 4.0667,
+    "anchor_loss": 400.8667,
+    "resume_wait": 7.0667
+  },
+  "vmax_s_per_m2": 29.3033,
+  "seconds_by_status": {
+    "valid": 143.8667,
+    "airborne": 24.9333,
+    "outlier": 4.6,
+    "off_view": 412.0,
+    "no_player": 0.2667,
+    "no_contact": 9.0667,
+    "outside": 1.4,
+    "out_of_margin": 3.8667
+  },
+  "valid_seconds_by_source": {
+    "two_feet": 98.2,
+    "one_foot": 34.8667,
+    "player_base": 10.8
+  },
+  "artifacts_sha256": {
+    "tracks_csv": "32d84640efc8ef50b206ed8f07907c5124c88a8cd15dc25f05626ac005941f71",
+    "h_json": "2e8fade50c214a774b9e4babd2014a8db470f281786be2b8bfa9fcde5df00c8c",
+    "heatmap_png": "836807d6216f4f5529bd059923d78497bae71a33afc30718c0c1fa0d77d5e57d",
+    "heatmap_active_png": "3ed93681a18991653169cd5cc01d4f1e14a7bf5813f682fee49bad2642bc77a8"
+  },
+  "verification_flags": {
+    "full_window_processed": true,
+    "decoded_frames_complete": true,
+    "has_observations": true,
+    "same_player_side_verified": false,
+    "continuous_window_feet_observed": false,
+    "continuous_600s_feet_observed": false
+  },
+  "analytics": {
+    "definition": "strict_adjacent_valid_pairs",
+    "total_distance_m": 253.25,
+    "motion_seconds": 127.6667,
+    "avg_speed_mps": 1.984,
+    "p95_speed_mps": 5.009,
+    "peak_speed_mps": 10.768,
+    "peak_over_limit_count": 5,
+    "source_switch_over_limit_count": 3,
+    "active_movement_seconds": 103.4,
+    "active_speed_threshold_mps": 0.55,
+    "active_has_data": true,
+    "active_vmax_s_per_m2": 22.6282,
+    "bridged_estimate": {
+      "max_gap_s": 0.4,
+      "total_distance_m": 364.94,
+      "motion_seconds": 164.8667,
+      "avg_speed_mps": 2.214,
+      "bridged_gap_count": 182,
+      "bridged_gap_seconds": 25.0667,
+      "bridged_extra_distance_m": 111.69
+    }
+  }
+}

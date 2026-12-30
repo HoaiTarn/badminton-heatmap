@@ -1,0 +1,84 @@
+{
+  "image_width_px": 1920,
+  "image_height_px": 1080,
+  "method": "auto",
+  "verification_level": "internal_line_geometry",
+  "video_name": "QF - MS - SHI Yu Qi (CHN) [7] vs. Viktor AXELSEN (DEN) [2] - BWF 2020.mp4",
+  "video_fps": 25.0,
+  "video_duration_s": 3012.2,
+  "reference_time_s": 839.0,
+  "landmarks": [
+    {
+      "id": "fit_short_left",
+      "x_m": 0.0,
+      "y_m": 1.98,
+      "u_px": 587.9,
+      "v_px": 819.87,
+      "split": "fit",
+      "origin": "observed"
+    },
+    {
+      "id": "fit_short_right",
+      "x_m": 5.18,
+      "y_m": 1.98,
+      "u_px": 1360.91,
+      "v_px": 822.24,
+      "split": "fit",
+      "origin": "observed"
+    },
+    {
+      "id": "fit_back_right",
+      "x_m": 5.18,
+      "y_m": 6.7,
+      "u_px": 1435.44,
+      "v_px": 1015.93,
+      "split": "fit",
+      "origin": "observed"
+    },
+    {
+      "id": "fit_back_left",
+      "x_m": 0.0,
+      "y_m": 6.7,
+      "u_px": 514.06,
+      "v_px": 1012.22,
+      "split": "fit",
+      "origin": "observed"
+    },
+    {
+      "id": "fit_far_short_left",
+      "x_m": 0.0,
+      "y_m": -1.98,
+      "u_px": 634.35,
+      "v_px": 698.87,
+      "split": "fit",
+      "origin": "observed"
+    },
+    {
+      "id": "fit_far_short_right",
+      "x_m": 5.18,
+      "y_m": -1.98,
+      "u_px": 1314.66,
+      "v_px": 702.05,
+      "split": "fit",
+      "origin": "observed"
+    },
+    {
+      "id": "chk_short_center",
+      "x_m": 2.59,
+      "y_m": 1.98,
+      "u_px": 975.0,
+      "v_px": 821.05,
+      "split": "check",
+      "origin": "observed"
+    },
+    {
+      "id": "chk_back_center",
+      "x_m": 2.59,
+      "y_m": 6.7,
+      "u_px": 974.13,
+      "v_px": 1014.08,
+      "split": "check",
+      "origin": "observed"
+    }
+  ]
+}

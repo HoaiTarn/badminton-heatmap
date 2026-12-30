@@ -1,0 +1,220 @@
+{
+  "images": 951,
+  "changed_image_bytes": [],
+  "counts": {
+    "changed_outside": 0,
+    "human_edited": 69,
+    "file_changed": 69,
+    "review_disagrees_with_file_change": 0,
+    "old_and_backup_diff": 0,
+    "review_counts_mismatch": 0,
+    "single_player": 9,
+    "old_boxes_retained_exact": 345,
+    "new_box_count": 488,
+    "old_box_count": 345,
+    "human_confirmed": 21
+  },
+  "validator_errors": [],
+  "validator_warnings": [
+    "Match 'match' appears in both test and train/val splits: ['test', 'train', 'val']",
+    "Match 'v5_nkl_axe' appears in both test and train/val splits: ['test', 'train']"
+  ],
+  "old": {
+    "sha256": "cb9ef4570626ddae96fe41c1ad15ca471dbeb1f5a151c68ae51c62db94b3e542",
+    "prefix": "",
+    "separator": "b''",
+    "strip": false
+  },
+  "new": {
+    "sha256": "8fe704d3cf8466068f4f4c93ccf4eca5a7c406912030e4c8f9a3aa9ed46fb633",
+    "prefix": "",
+    "separator": "b''",
+    "strip": false
+  },
+  "v1": {
+    "0": 96,
+    "1": 169,
+    "all_0.1px": 2
+  },
+  "anchors": {
+    "6": 27,
+    "8": 47,
+    "7": 16
+  },
+  "per_image": {
+    "y056": {
+      "p1": 53,
+      "f2": 49,
+      "f3": 35,
+      "p2": 37,
+      "f1": 3,
+      "f4": 3
+    },
+    "homography": {
+      "p1": 90,
+      "f2": 82,
+      "f1": 7,
+      "f3": 1
+    }
+  },
+  "flags": [
+    [
+      "v12_cm25_test_0018_t0471.73",
+      "y056",
+      2,
+      3,
+      8
+    ],
+    [
+      "v12_cm25_test_0020_t0475.73",
+      "y056",
+      2,
+      3,
+      8
+    ],
+    [
+      "v12_cm25_test_0023_t0482.73",
+      "y056",
+      2,
+      3,
+      6
+    ],
+    [
+      "v12_cm25_test_0033_t0615.00",
+      "homography",
+      1,
+      3,
+      8
+    ]
+  ],
+  "operating_points": {
+    "y056_near_player_conf": {
+      "gt": 127,
+      "pred": 93,
+      "hit": 92,
+      "hit_any_pred": 92,
+      "precision": 0.98925,
+      "recall": 0.72441
+    },
+    "y056_far_player_conf": {
+      "gt": 44,
+      "pred": 18,
+      "hit_any_pred": 18,
+      "hit": 18,
+      "precision": 1.0,
+      "recall": 0.40909
+    },
+    "y056_near_player_low_conf": {
+      "gt": 127,
+      "pred": 96,
+      "hit": 95,
+      "hit_any_pred": 95,
+      "precision": 0.98958,
+      "recall": 0.74803
+    },
+    "y056_far_player_low_conf": {
+      "gt": 44,
+      "pred": 21,
+      "hit_any_pred": 21,
+      "hit": 21,
+      "precision": 1.0,
+      "recall": 0.47727
+    },
+    "y056_near_foot_conf": {
+      "gt": 218,
+      "pred": 152,
+      "hit": 150,
+      "hit_any_pred": 150,
+      "precision": 0.98684,
+      "recall": 0.68807
+    },
+    "y056_far_foot_conf": {
+      "gt": 99,
+      "pred": 6,
+      "hit_any_pred": 6,
+      "hit": 6,
+      "precision": 1.0,
+      "recall": 0.06061
+    },
+    "y056_near_foot_low_conf": {
+      "gt": 218,
+      "pred": 159,
+      "hit": 156,
+      "hit_any_pred": 156,
+      "precision": 0.98113,
+      "recall": 0.7156
+    },
+    "y056_far_foot_low_conf": {
+      "gt": 99,
+      "pred": 13,
+      "hit_any_pred": 13,
+      "hit": 13,
+      "precision": 1.0,
+      "recall": 0.13131
+    },
+    "homography_near_player_conf": {
+      "gt": 90,
+      "pred": 90,
+      "hit": 90,
+      "hit_any_pred": 90,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "homography_far_player_conf": {
+      "gt": 81,
+      "pred": 21,
+      "hit_any_pred": 20,
+      "hit": 20,
+      "precision": 0.95238,
+      "recall": 0.24691
+    },
+    "homography_near_player_low_conf": {
+      "gt": 90,
+      "pred": 90,
+      "hit": 90,
+      "hit_any_pred": 90,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "homography_far_player_low_conf": {
+      "gt": 81,
+      "pred": 27,
+      "hit_any_pred": 26,
+      "hit": 26,
+      "precision": 0.96296,
+      "recall": 0.32099
+    },
+    "homography_near_foot_conf": {
+      "gt": 174,
+      "pred": 152,
+      "hit": 150,
+      "hit_any_pred": 150,
+      "precision": 0.98684,
+      "recall": 0.86207
+    },
+    "homography_far_foot_conf": {
+      "gt": 143,
+      "pred": 6,
+      "hit_any_pred": 6,
+      "hit": 6,
+      "precision": 1.0,
+      "recall": 0.04196
+    },
+    "homography_near_foot_low_conf": {
+      "gt": 174,
+      "pred": 157,
+      "hit": 154,
+      "hit_any_pred": 154,
+      "precision": 0.98089,
+      "recall": 0.88506
+    },
+    "homography_far_foot_low_conf": {
+      "gt": 143,
+      "pred": 15,
+      "hit_any_pred": 15,
+      "hit": 15,
+      "precision": 1.0,
+      "recall": 0.1049
+    }
+  }
+}

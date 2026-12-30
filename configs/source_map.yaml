@@ -1,0 +1,53 @@
+# Canonical match and camera-stream provenance map for datasets/manifest.csv.
+# Used by src/curation.py to detect cross-split temporal leakage even across distinct clip filenames.
+sources:
+  match:
+    match_id: thailand_open_2021_axelsen_christie
+    source_id: thailand_open_cam_tv
+    source_offset_s: 405.0
+    notes: "600s broadcast clip cut starting +405.0s into the same source stream as v7_axe_chr."
+  v7_axe_chr:
+    match_id: thailand_open_2021_axelsen_christie
+    source_id: thailand_open_cam_tv
+    source_offset_s: 0.0
+  v2_syq_axe:
+    match_id: bwf2020_qf_syq_axelsen
+    source_id: bwf2020_qf_syq_axelsen_tv
+    source_offset_s: 0.0
+  v3_asy_int:
+    match_id: asy_intanon_match
+    source_id: asy_intanon_tv
+    source_offset_s: 0.0
+  v5_nkl_axe:
+    match_id: nkl_axelsen_match
+    source_id: nkl_axelsen_tv
+    source_offset_s: 0.0
+  v6_mom_axe:
+    match_id: bwf2020_f_momota_axelsen
+    source_id: bwf2020_f_momota_axelsen_tv
+    source_offset_s: 0.0
+  v8_syq_wtf23:
+    match_id: wtf2023_f_syq_axelsen
+    source_id: wtf2023_tv_high
+    source_offset_s: 0.0
+  v9_nice_4k:
+    match_id: wtf2023_f_syq_axelsen
+    source_id: wtf2023_tripod_low
+    source_offset_s: 0.0
+    notes: "Same match as v8_syq_wtf23 captured from a low court-level tripod camera angle."
+  v10_paris24:
+    match_id: paris2024_ms_final
+    source_id: paris2024_tv
+    source_offset_s: 0.0
+  v11_review26:
+    match_id: wtf2026_review_show
+    source_id: wtf2026_review_tv
+    source_offset_s: 0.0
+  v12_cm25_test:
+    match_id: china_masters_2025_f_why_lcy
+    source_id: cm2025_tv
+    source_offset_s: 0.0
+  hard_neg:
+    match_id: hard_negatives
+    source_id: hard_negatives
+    source_offset_s: 0.0

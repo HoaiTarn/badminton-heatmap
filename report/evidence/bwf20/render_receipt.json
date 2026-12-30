@@ -1,0 +1,23 @@
+{
+  "schema_version": "2.1",
+  "source_video": "QF - MS - SHI Yu Qi (CHN) [7] vs. Viktor AXELSEN (DEN) [2] - BWF 2020.mp4",
+  "duration_s": 600.0,
+  "fps": 25,
+  "speed": 6.0,
+  "size_px": [
+    1920,
+    1080
+  ],
+  "expected_demo_duration_s": 100.0,
+  "out_frames": 2500,
+  "rendered_valid_frames": 603,
+  "pts_mismatches": 0,
+  "artifacts_sha256": {
+    "tracks_csv": "32d84640efc8ef50b206ed8f07907c5124c88a8cd15dc25f05626ac005941f71",
+    "h_json": "2e8fade50c214a774b9e4babd2014a8db470f281786be2b8bfa9fcde5df00c8c",
+    "summary_json": "e01d4a4f312e47915adc736bf943323eac12d4693325c839be6aa8384864e4c8",
+    "heatmap_png": "836807d6216f4f5529bd059923d78497bae71a33afc30718c0c1fa0d77d5e57d",
+    "heatmap_active_png": "3ed93681a18991653169cd5cc01d4f1e14a7bf5813f682fee49bad2642bc77a8",
+    "demo_mp4": "3d6b82ec1b4e04215db7cc400c3e1c3ed846f575b920b33d636a3400158a56b5"
+  }
+}

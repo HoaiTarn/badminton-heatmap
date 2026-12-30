@@ -1,0 +1,9 @@
+split,id,err_px,err_m
+fit,fit_short_left,1.731,0.0413
+fit,fit_short_right,0.983,0.0238
+fit,fit_back_right,0.380,0.0061
+fit,fit_back_left,0.544,0.0090
+fit,fit_far_short_left,1.319,0.0382
+fit,fit_far_short_right,0.785,0.0194
+check,chk_short_center,1.257,0.0325
+check,chk_back_center,0.559,0.0076

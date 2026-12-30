@@ -1,0 +1,7 @@
+# Keep the bytes used by the V3 receipts independent of the checkout OS.
+/report/evidence/** -text
+/datasets/manifest.csv -text
+*.pt binary
+*.png binary
+*.docx binary
+*.pdf binary

@@ -1,0 +1,60 @@
+{
+  "image_width_px": 1920,
+  "image_height_px": 1080,
+  "landmark_ids": [
+    "fit_short_left",
+    "fit_short_right",
+    "fit_back_right",
+    "fit_back_left",
+    "fit_far_short_left",
+    "fit_far_short_right"
+  ],
+  "inlier_mask": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "h_m2px": [
+    [
+      139.83428696589914,
+      -31.162671986706926,
+      612.5823615020005
+    ],
+    [
+      0.6128560203484493,
+      5.952701647959045,
+      755.4522510831406
+    ],
+    [
+      7.994866826367848e-05,
+      -0.03200903873809383,
+      1.0
+    ]
+  ],
+  "h_px2m": [
+    [
+      0.007143002806738366,
+      0.002738893490909101,
+      -6.444780780751446
+    ],
+    [
+      -0.00013095550545742793,
+      0.033134891080827907,
+      -24.951607023621317
+    ],
+    [
+      -4.762833408955919e-06,
+      0.001060397041301626,
+      0.20183829584388338
+    ]
+  ],
+  "source_video": "QF - MS - SHI Yu Qi (CHN) [7] vs. Viktor AXELSEN (DEN) [2] - BWF 2020.mp4",
+  "video_fps": 25.0,
+  "video_duration_s": 3012.2,
+  "reference_time_s": 839.0,
+  "verification_level": "internal_line_geometry",
+  "landmarks_sha256": "1aa395810d09638404b7c8bd0ce8bfe5733f448350814f1ee9a637a59fecbf4b"
+}

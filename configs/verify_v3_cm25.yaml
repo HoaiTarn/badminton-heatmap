@@ -1,0 +1,138 @@
+project:
+  seed: 42
+  output_dir: artifacts/verify_v3_cm25
+  cache_dir: artifacts/verify_v3_cm25/cache
+input:
+  video: datasets/raw/LI-NING China Masters 2025 - Weng Hong Yang (CHN) vs. Lin Chun-Yi (TPE) - F.mp4
+  start_s: 360.0                 # CM25 singles. No manual identity certificate.
+  duration_s: 600.0
+  sample_hz: 15
+  clock: pts
+  max_frame_age_s: 0.06
+  target: near_single
+  allow_side_switch: false
+data:
+  manifest: datasets/manifest.csv
+  dataset_root: datasets/singles
+  data_yaml: training/data.yaml
+  candidate_hz: 2
+  target_frames: 300
+  split_ratio: [0.70, 0.15, 0.15]
+  split_by: rally_id
+  split_gap_s: 2.0
+model:
+  task: detect
+  init: yolo26m.pt
+  weights: models/best.pt
+  names: {0: player, 1: foot}
+  device: 0
+  imgsz: 960
+train:
+  platform: colab_a100
+  project: training/runs
+  name: singles_yolo26m_960
+  epochs: 80
+  patience: 15
+  batch: 16                      # A100 preset. Supplied checkpoint used T4, batch 8.
+  workers: 4
+  amp: true
+  cache: ram
+  optimizer: auto
+  fliplr: 0.5
+  flipud: 0.0
+  mosaic: 0.20
+  close_mosaic: 8
+  mixup: 0.0
+  perspective: 0.0
+  degrees: 0.0
+  scale: 0.20
+  hsv_h: 0.01
+  hsv_s: 0.25
+  hsv_v: 0.20
+detect:
+  conf: 0.15
+  player_conf: 0.45
+  foot_conf: 0.25
+  player_low_conf: 0.25
+  foot_low_conf: 0.15
+  iou: 0.50
+  agnostic_nms: false
+  max_det: 24
+court:
+  width_m: 5.18
+  length_m: 6.70
+  short_service_m: 1.98
+  center_x_m: 2.59
+  rear_from_net_m: 4.72
+  origin: net_left
+  y_direction: towards_camera
+calibration:
+  landmarks: artifacts/verify_v3_cm25/court_points.json
+  output: artifacts/verify_v3_cm25/H.json
+  fit_direction: m_to_px
+  reference_height_px: 1080
+  ransac_px: 4.0
+  min_inliers: 5
+  min_check: 2
+  max_check_rmse_px: 5.0
+  max_check_rmse_m: 0.10
+scene:
+  overrides: artifacts/verify_v3_cm25/intervals.csv
+  reference_time_s: null
+  check_hz: 5
+  hsv_cut_distance: 0.55
+  anchor_count: 4
+  min_anchor_matches: 3
+  anchor_ncc_min: 0.72
+  resume_checks: 3
+tracking:
+  margin_side_back_m: 0.60
+  margin_net_m: 0.10
+  confirm_samples: 2
+  foot_bottom_fraction: 0.45
+  expand_x_fraction: 0.15
+  expand_bottom_fraction: 0.08
+  duplicate_foot_iou: 0.60
+  max_feet: 2
+  max_stance_m: 2.20
+  fallback_samples: 2
+  jump_window_s: 0.40
+  jump_rise_fraction: 0.08
+  max_speed_mps: 9.0
+  jitter_allowance_m: 0.20
+  reset_gap_s: 0.40
+  interpolate_gaps: false
+  smooth_kalman: true
+heatmap:
+  cells_per_m: 50
+  sigma_m: 0.25
+  boundary: reflect
+  cmap: YlOrRd
+  scale: final_max
+  percent_denominator: valid_seconds
+  active_speed_mps: 0.55
+  dpi: 200
+render:
+  output: artifacts/verify_v3_cm25/demo.mp4
+  size_px: [1920, 1080]
+  fps: 25
+  speed: 6.0
+  duration_limit_s: 120.0
+  codec: libx264
+  pix_fmt: yuv420p
+  crf: 18
+  audio: false
+  player_square_scale: 1.04
+  line_width_px: 3
+  player_color: "#18E1FF"
+  foot_color: "#FFD54A"
+  contact_color: "#FFFFFF"
+  representative_color: "#55FF87"
+  minimap_corner: top_right
+  minimap_width_px: 300
+  margin_px: 24
+  show_xy_m: true
+  show_source_time: true
+  show_status: true
+
+
